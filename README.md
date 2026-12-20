@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Saqib-Abbasi110"><img src="assets/link-1.svg" width="96%" alt="GitHub @Saqib-Abbasi110"></a>
+  <a href="https://www.linkedin.com/in/muhammad-saqib-3b8241386/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn Muhammad Saqib"></a>
+  <a href="https://github.com/Saqib-Abbasi110"><img src="assets/link-2.svg" width="48%" alt="GitHub @Saqib-Abbasi110"></a>
 </p>
 
 <p align="center">
