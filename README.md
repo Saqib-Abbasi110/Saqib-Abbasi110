@@ -1,16 +1,33 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Muhammad Saqib. Java &amp; Spring Boot / C# &amp; ASP.NET Core / Python &amp; Streamlit.">
+</p>
 
-<!--
-**Saqib-Abbasi110/Saqib-Abbasi110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build full-stack apps that solve everyday problems. Projects: SkillUp-Academy, Smart_Finance, expense-tracker-api. Backends in Java, C# and Python. I build web apps and APIs: a freelance-skills academy in ASP.NET Core MVC, a multi-user personal finance app in Python and Streamlit made for the SZABIST Larkana hackathon, and a REST expense API with Spring Boot and MySQL. Right now: building SkillUp-Academy.">
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/Saqib-Abbasi110"><img src="assets/link-1.svg" width="96%" alt="GitHub @Saqib-Abbasi110"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Saqib-Abbasi110/SkillUp-Academy"><img src="assets/project-1.svg" width="49%" alt="SkillUp-Academy: Learn freelancing with courses, video lessons, quizzes, practice projects and certificates."></a>
+  <a href="https://github.com/Saqib-Abbasi110/Smart_Finance"><img src="assets/project-2.svg" width="49%" alt="Smart_Finance: Track income and expenses, set budgets and get warnings before you overspend."></a>
+  <a href="https://github.com/Saqib-Abbasi110/expense-tracker-api"><img src="assets/project-3.svg" width="49%" alt="expense-tracker-api: A Spring Boot REST API to add, track and organize daily expenses."></a>
+</p>
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, cs, dotnet, py, mysql, bootstrap, maven, postman, git, github, githubactions">
+</p>
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Saqib-Abbasi110's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Saqib-Abbasi110's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

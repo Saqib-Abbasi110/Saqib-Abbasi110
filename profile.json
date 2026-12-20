@@ -1,0 +1,24 @@
+{
+  "username": "Saqib-Abbasi110",
+  "name": "Muhammad Saqib",
+  "accent": "#d7ff3c",
+  "roles": ["Java & Spring Boot", "C# & ASP.NET Core", "Python & Streamlit"],
+  "chips": ["@Saqib-Abbasi110", "building in public"],
+  "headlines": [
+    "I build full-stack apps that solve everyday problems.",
+    "Projects: SkillUp-Academy, Smart_Finance, expense-tracker-api.",
+    "Backends in Java, C# and Python."
+  ],
+  "about": "I build web apps and APIs: a freelance-skills academy in ASP.NET Core MVC, a multi-user personal finance app in Python and Streamlit made for the SZABIST Larkana hackathon, and a REST expense API with Spring Boot and MySQL.",
+  "now": "building SkillUp-Academy.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "@Saqib-Abbasi110", "url": "https://github.com/Saqib-Abbasi110"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "SkillUp-Academy", "description": "Learn freelancing with courses, video lessons, quizzes, practice projects and certificates.", "language": "C#", "language_color": "#178600"},
+    {"repo": "Smart_Finance", "description": "Track income and expenses, set budgets and get warnings before you overspend.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "expense-tracker-api", "description": "A Spring Boot REST API to add, track and organize daily expenses.", "language": "Java", "language_color": "#b07219"}
+  ],
+  "tools": ["java", "spring", "cs", "dotnet", "py", "mysql", "bootstrap", "maven", "postman", "git", "github", "githubactions"]
+}
